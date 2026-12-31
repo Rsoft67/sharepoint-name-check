@@ -8,7 +8,7 @@ A PowerShell script that reads a list of files and says, before they are copied 
 Action    Item                     Reason                                           NewName      FilesBelow
 ------    ----                     ------                                           -------      ----------
 Rename    Forms                    reserved name                                    Forms_                1
-Ask       Projects_                space at the end; 'Projects' already exists here                       1
+Ask       'Projects '              space at the start or the end; 'Projects' already exists here          1
 Leave out Budget 2026/~$total.xlsx temporary Office file                                                  0
 Ask       Budget 2026/offer?.docx  forbidden character; 'offer-.docx' already exists here                 0
 Rename    Budget 2026/Q1: forecast forbidden character                              Q1- forecast          3
